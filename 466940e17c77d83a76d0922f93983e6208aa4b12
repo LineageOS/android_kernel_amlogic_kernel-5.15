@@ -16,6 +16,24 @@
       "message": "This should be necessary with https://github.com/LineageOS/android_kernel_amlogic_kernel-5.15/commit/d551647f3bce231df4a90504e6d3ccb3b38a6f7a and a companing change that sets desired path in kernel cmdline.",
       "revId": "466940e17c77d83a76d0922f93983e6208aa4b12",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e53922e6_59be3cf3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-03T22:07:21Z",
+      "side": 1,
+      "message": "*should NOT*",
+      "parentUuid": "fbee833d_67cbf7b8",
+      "revId": "466940e17c77d83a76d0922f93983e6208aa4b12",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
