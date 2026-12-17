@@ -60,7 +60,8 @@ def amlogic_kernel_platform(
         gki_modules_remove = None,
         system_dlkm_modules_load = None,
         dtbo_srcs = None,
-        make_goals = None):
+        make_goals = None,
+        defconfig_fragments = None):
     kernel_modules = kernel_modules or []
     gki_modules = [m for m in get_gki_modules_list("arm64") if m not in (gki_modules_remove or [])]
     build_config = build_config or "//vendor/amlogic/kernel:build.config.{}.bazel".format(name)
@@ -77,6 +78,7 @@ def amlogic_kernel_platform(
         outs = _IMAGE_OUTS + dtb_outs,
         build_config = build_config,
         kconfig_ext = "//vendor/amlogic/common_drivers:Kconfig.ext",
+        defconfig_fragments = defconfig_fragments,
         dtstree = "//vendor/amlogic/common_drivers:common_drivers_dtstree",
         collect_unstripped_modules = True,
         strip_modules = True,
